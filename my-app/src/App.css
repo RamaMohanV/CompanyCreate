@@ -1,0 +1,175 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+
+/* Base styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+   
+    padding-top: 100px; /* adjust this to match your navbar height */
+  }
+
+
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #222;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+h3 {
+    font-size: 1.8rem;
+     font-weight: bold;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Links */
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Container layout */
+.container {
+    width: 85%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Two-column layout */
+.section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* About page image on right */
+.about .content {
+    flex: 1;
+    
+}
+
+.about .image {
+    flex: 1;
+    text-align: right;
+}
+
+/* Contact page image on left */
+.contact .image {
+    flex: 1;
+}
+
+.contact .content {
+    flex: 1;
+}
+
+/* Services page image on left */
+.services .image {
+    flex: 1;
+}
+
+.services .content {
+    flex: 1;
+}
+
+/* Buttons */
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Footer styling */
+.footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+    }
+    .about .image,
+    .about .content,
+    .contact .image,
+    .contact .content,
+    .services .image,
+    .services .content {
+        text-align: center;
+    }
+}
+/* Section-specific background colors */
+.home {
+    background-color: #edeff1; /* Light blue - clean and professional */
+    padding: 80px 0;
+}
+
+.about {
+    background-color: #ebe9e8; /* Soft beige/orange tone */
+    padding: 80px 0;
+}
+
+.services {
+    background-color: #f9f9f9; /* Light gray - neutral */
+    padding: 80px 0;
+}
+
+.contact {
+    background-color: #eef6f9; /* Very light teal/blue */
+    padding: 80px 0;
+}
+
+.jobs {
+    background-color: #f5f5f5; /* Slightly darker gray for contrast */
+    padding: 80px 0;
+}
+
+/* Optional: Add subtle rounded corners and shadow for sections */
+.section {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    margin: 20px auto;
+    width: 95%;
+}

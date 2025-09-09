@@ -1,0 +1,38 @@
+/* Navigation.css */
+
+/* Full-width background image for the navbar */
+.custom-navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color:white ;
+    background-size: cover;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 1rem;
+    color: #fff;
+}
+
+/* Styling for the logo */
+.custom-logo {
+    height: 80px;
+    width: auto;
+}
+
+/* Adjusting body content to prevent overlap */
+body {
+    padding-top: 100px; /* Adjust based on navbar height */
+}
+
+/* Navbar links styling */
+.navbar-nav .nav-link {
+    color: #443434 !important;
+    font-weight: 500;
+    margin-left: 1rem;
+    transition: color 0.3s;
+}
+
+/* Hover effect for links */
+.navbar-nav .nav-link:hover {
+    color: #ffd700 !important; /* Golden color on hover */
+}
